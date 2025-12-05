@@ -1,0 +1,23 @@
+[
+  {
+    "id": "home",
+    "title": "DashbHomeoard",
+    "targetKey": "home",
+    "iconName": "dashboard_outlined",
+    "enabled": true
+  },
+  {
+    "id": "settings",
+    "title": "Settings",
+    "targetKey": "settings",
+    "iconName": "settings_outlined",
+    "enabled": true
+  },
+  {
+    "id": "notifications",
+    "title": "Notifications",
+    "targetKey": "notifications",
+    "iconName": "notifications_outlined",
+    "enabled": true
+  }
+]

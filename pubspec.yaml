@@ -1,0 +1,27 @@
+name: fynxt_arch
+description: Workspace root for the Fynxt monorepo (Melos-managed)
+publish_to: "none"
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+workspace:
+  - core_app
+  - main_app
+  - network_layer
+  - service_layer
+  - template_1
+  - template_2
+  - template_3
+  - fx_components_package
+dev_dependencies:
+  melos: ^7.3.0
+
+melos:
+  scripts:
+    bootstrap:
+      description: Install dependencies for every package in the workspace.
+      run: melos bootstrap
+    gen:
+      description: Run code generation in all packages that depend on build_runner.
+      run: melos exec --depends-on build_runner -- flutter pub run build_runner build --delete-conflicting-outputs
+# Keeping the root as a Dart package can help certain tooling resolve
+# `dart run` behaviors. No dependencies needed here.

@@ -1,0 +1,125 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "fynxt_arch",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "core_app",
+            "cwd": "core_app",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "core_app (profile mode)",
+            "cwd": "core_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "core_app (release mode)",
+            "cwd": "core_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "main_app",
+            "cwd": "main_app",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "main_app (profile mode)",
+            "cwd": "main_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "main_app (release mode)",
+            "cwd": "main_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "network_layer",
+            "cwd": "network_layer",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "service_layer",
+            "cwd": "service_layer",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "template_1",
+            "cwd": "template_1",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "template_1 (profile mode)",
+            "cwd": "template_1",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "template_1 (release mode)",
+            "cwd": "template_1",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "template_2",
+            "cwd": "template_2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "template_2 (profile mode)",
+            "cwd": "template_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "template_2 (release mode)",
+            "cwd": "template_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "template_3",
+            "cwd": "template_3",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "template_3 (profile mode)",
+            "cwd": "template_3",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "template_3 (release mode)",
+            "cwd": "template_3",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}

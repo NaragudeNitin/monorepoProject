@@ -1,0 +1,18 @@
+{
+    "status": "success",
+    "data": [
+      {
+        "id": "inr",
+        "name": "INR Wallet"
+      },
+      {
+        "id": "usd",
+        "name": "USD Wallet"
+      },
+      {
+        "id": "eur",
+        "name": "EUR Wallet"
+      }
+    ]
+  }
+  

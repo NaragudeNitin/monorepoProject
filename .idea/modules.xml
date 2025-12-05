@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+<module fileurl="file://$PROJECT_DIR$/core_app/melos_core_app.iml" filepath="$PROJECT_DIR$/core_app/melos_core_app.iml"/>
+<module fileurl="file://$PROJECT_DIR$/main_app/melos_main_app.iml" filepath="$PROJECT_DIR$/main_app/melos_main_app.iml"/>
+<module fileurl="file://$PROJECT_DIR$/network_layer/melos_network_layer.iml" filepath="$PROJECT_DIR$/network_layer/melos_network_layer.iml"/>
+<module fileurl="file://$PROJECT_DIR$/service_layer/melos_service_layer.iml" filepath="$PROJECT_DIR$/service_layer/melos_service_layer.iml"/>
+<module fileurl="file://$PROJECT_DIR$/template_1/melos_template_1.iml" filepath="$PROJECT_DIR$/template_1/melos_template_1.iml"/>
+<module fileurl="file://$PROJECT_DIR$/template_2/melos_template_2.iml" filepath="$PROJECT_DIR$/template_2/melos_template_2.iml"/>
+<module fileurl="file://$PROJECT_DIR$/template_3/melos_template_3.iml" filepath="$PROJECT_DIR$/template_3/melos_template_3.iml"/>
+<module fileurl="file://$PROJECT_DIR$/melos_fynxt_arch.iml" filepath="$PROJECT_DIR$/melos_fynxt_arch.iml"/>
+<module fileurl="file://$PROJECT_DIR$/fx_components/melos_fx_components.iml" filepath="$PROJECT_DIR$/fx_components/melos_fx_components.iml"/>
+<module fileurl="file://$PROJECT_DIR$/.idea/fynxt_arch.iml" filepath="$PROJECT_DIR$/.idea/fynxt_arch.iml"/>
+    </modules>
+  </component>
+</project>

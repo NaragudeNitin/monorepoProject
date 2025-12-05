@@ -1,0 +1,11 @@
+targets:
+  $default:
+    builders:
+      core_app|route_registry:
+        enabled: true
+        options:
+          target_package: main_app
+          fallback_template: template_2
+          fallback_aliases:
+
+

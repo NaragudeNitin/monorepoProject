@@ -1,0 +1,16 @@
+name: service_layer
+version: 0.1.0
+publish_to: "none"
+resolution: workspace
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+dependencies:
+  network_layer:
+    path: ../network_layer
+  sdui_models:
+    path: ../packages/sdui_models
+  meta: ^1.15.0
+  flutter_local_notifications: ^18.0.1
+  firebase_messaging: ^15.1.3
+  shared_preferences: ^2.2.2
+  get: ^4.6.6

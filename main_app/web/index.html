@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="main_app">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+
+  <title>main_app</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Material Icons Font for Flutter -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+  <!-- Firebase SDK will be loaded by Flutter Firebase packages -->
+  <!-- Register service worker for push notifications -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/firebase-messaging-sw.js')
+          .then((registration) => {
+            console.log('Service Worker registered successfully:', registration.scope);
+          })
+          .catch((error) => {
+            console.log('Service Worker registration failed:', error);
+          });
+      });
+    }
+    function createIframe(src) {
+      console.log('createIframe called with src:', src);
+      var iframe = document.createElement("iframe");
+      iframe.src = src;
+      iframe.width = "100%";
+      iframe.height = "100%";
+      iframe.style.border = "none";
+      iframe.style.display = "block";
+      iframe.style.margin = "0 auto";
+      
+      // Try to find Flutter app container, otherwise append to body
+      var flutterContainer = document.querySelector('flt-glass-pane') || 
+                            document.querySelector('flt-scene-host') ||
+                            document.body;
+      
+      // Remove existing iframe if any
+      var existingIframe = flutterContainer.querySelector('iframe');
+      if (existingIframe) {
+        existingIframe.remove();
+      }
+      
+      flutterContainer.appendChild(iframe);
+      console.log('Iframe created and appended');
+    }
+  </script>
+</head>
+
+<body>
+  <script src="flutter_bootstrap.js" async>
+
+    // Ensure this is available when the app runs
+    window.addEventListener('load', function () {
+      // Add additional initialization if needed
+    });
+
+  </script>
+</body>
+
+</html>

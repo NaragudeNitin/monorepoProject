@@ -1,0 +1,83 @@
+{
+  "colors": {
+    "format": "hex",
+    "general": {
+      "primary": "#5869FD",
+      "secondary": "#21A7C5",
+      "tertiary": "#EA5BD7",
+      "background": "#F0F0F0"
+    },
+    "typography": {
+      "headingText": "#000000",
+      "bodyText": "#4C4C4C",
+      "labelText": "#AAAAAA",
+      "link": "#5869FD"
+    },
+    "uiElements": {
+      "buttonBackground": "#5869FD",
+      "buttonText": "#FFFFFF",
+      "inputFieldBackground": "#FFFFFF",
+      "inputFieldBorder": "#CCCCCC",
+      "navBarBackground": "#FFFFFF",
+      "footerBackground": "#F8F8F8"
+    },
+    "status": {
+      "success": "#28A745",
+      "error": "#DC3545",
+      "warning": "#FFC107",
+      "info": "#17A2B8"
+    }
+  },
+  "typography": {
+    "heading": {
+      "font": "Hiragino Kaku Gothic Pro",
+      "scale": 100
+    },
+    "body": {
+      "font": "Inter",
+      "scale": 70
+    }
+  },
+  "socialMedia": {
+    "facebook": "https://www.facebook.com/fynxt",
+    "twitter": "https://www.twitter.com/fynxt",
+    "linkedin": "https://www.linkedin.com/company/fynxt",
+    "instagram": "https://www.instagram.com/fynxt"
+  },
+  "logos": {
+    "web": {
+      "logo": {
+        "widthPx": 90,
+        "image_url": "https://www.fynxt.com/logo.png"
+      },
+      "favicon": {
+        "sizePx": 32,
+        "image_url": "https://www.fynxt.com/logo.png"
+      }
+    },
+    "mobile": {
+      "logo": {
+        "widthPx": 90,
+        "image_url": "https://www.fynxt.com/logo.png"
+      },
+      "favicon": {
+        "sizePx": 32,
+        "image_url": "https://www.fynxt.com/logo.png"
+      }
+    },
+    "email": {
+      "logo": {
+        "widthPx": 90,
+        "image_url": "https://www.fynxt.com/logo.png"
+      },
+      "favicon": {
+        "sizePx": 32,
+        "image_url": "https://www.fynxt.com/logo.png"
+      }
+    }
+  },
+  "banners": [
+    "https://www.fynxt.com/banner1.png",
+    "https://www.fynxt.com/banner2.png"
+  ]
+}

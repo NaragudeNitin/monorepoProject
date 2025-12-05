@@ -1,0 +1,4 @@
+name: fynxt_arch
+
+## Melos v7+ uses Pub Workspaces for package membership and script definitions.
+## Workspace members and scripts are declared in the root pubspec.yaml.

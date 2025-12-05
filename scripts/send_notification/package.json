@@ -1,0 +1,27 @@
+{
+  "name": "fynnxt-send-notification",
+  "version": "1.0.0",
+  "description": "Script to send push notifications via Firebase Cloud Messaging",
+  "type": "module",
+  "main": "send_notification.js",
+  "scripts": {
+    "send": "node send_notification.js",
+    "send-topic": "node send_notification.js --topic",
+    "send-token": "node send_notification.js --token"
+  },
+  "keywords": [
+    "firebase",
+    "fcm",
+    "notifications",
+    "push"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "firebase-admin": "^12.7.0"
+  }
+}
+
+
+
+

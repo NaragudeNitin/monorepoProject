@@ -1,0 +1,15 @@
+targets:
+  $default:
+    builders:
+      core_app|route_registry:
+        enabled: true
+
+builders:
+  route_registry:
+    import: "package:core_app/src/generators/builder.dart"
+    builder_factories: ["routeRegistryBuilder"]
+    build_extensions:
+      '$package$':
+        - lib/generated/routes_index.g.dart
+    auto_apply: none
+    build_to: source

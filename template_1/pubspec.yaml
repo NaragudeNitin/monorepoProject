@@ -1,0 +1,34 @@
+name: template_1
+version: 0.1.0
+publish_to: "none"
+resolution: workspace
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+flutter:
+  assets:
+    - assets/images/
+
+dependencies:
+  flutter:
+    sdk: flutter
+  main_app:
+    path: ../main_app
+  core_app:
+    path: ../core_app
+  service_layer:
+    path: ../service_layer
+  fx_components:
+    path: ../fx_components_package
+  sdui_models:
+    path: ../packages/sdui_models
+  sdui_core:
+    path: ../packages/sdui_core
+  go_router: ^14.2.0
+  meta: ^1.15.0
+  get: ^4.6.6
+  js: ^0.6.7
+  web: ^1.0.0
+  webview_flutter: ^4.9.0
+  riverpod: ^2.5.1
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.3.0

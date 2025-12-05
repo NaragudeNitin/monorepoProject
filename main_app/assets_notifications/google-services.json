@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1088549254251",
+    "project_id": "fynxt-push-test",
+    "storage_bucket": "fynxt-push-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088549254251:android:3b2eb12189b934ab826d2e",
+        "android_client_info": {
+          "package_name": "com.example.mainApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL_0rDa4gHr7_W67Goa_hWiRMlhr1AK5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

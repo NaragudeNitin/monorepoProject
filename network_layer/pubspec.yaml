@@ -1,0 +1,15 @@
+name: network_layer
+version: 0.1.0
+publish_to: "none"
+resolution: workspace
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+dependencies:
+  dio: ^5.5.0+1
+  meta: ^1.15.0
+  graphql: ^5.2.1
+  intl: ^0.20.2
+  logger:
+    git:
+      url: https://github.com/t0uh33d/logger.git
+      ref: main
